@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="ChatBot/ChatBot.csproj" Id="37a99b1b-8dfb-4075-b6f8-4802cf93490b" />
+    <Project Path="src/VectorChatbot.Core/VectorChatbot.Core.csproj" />
+  </Folder>
+</Solution>
